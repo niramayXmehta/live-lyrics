@@ -1,0 +1,120 @@
+{
+  "title": "Dole Dole",
+  "lines": [
+    {
+      "index": 0,
+      "display": "Dole dole jyaan dashe digpaala, evo maaraa hariswaameeno darabaara...",
+      "match":   "dole dole jyaan dashe digpaala evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 1,
+      "display": "He aavyaa dhaama thakee dharanee aaja, evo maaraa hariswaameeno darabaara...",
+      "match":   "he aavyaa dhaama thakee dharanee aaja evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 2,
+      "display": "Dole dole jyaan dashe digpaala, evo maaraa hariswaameeno darabaara...",
+      "match":   "dole dole jyaan dashe digpaala evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 3,
+      "display": "He aavyaa dhaama thakee dharanee aaja, evo maaraa hariswaameeno darabaara...",
+      "match":   "he aavyaa dhaama thakee dharanee aaja evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 4,
+      "display": "Svaamishreejeene dhaaree vicharataa, shaastreemahaaraaja emaan pragata biraajataa;",
+      "match":   "svaamishreejeene dhaaree vicharataa shaastree mahaaraaja emaan pragata biraajataa"
+    },
+    {
+      "index": 5,
+      "display": "Ho enaa dhabakaare yogee mahaaraaja, evo maaraa hariswaameeno darabaara...",
+      "match":   "ho enaa dhabakaare yogee mahaaraaja evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 6,
+      "display": "Dole dole jyaan dashe digpaala, evo maaraa hariswaameeno darabaara...",
+      "match":   "dole dole jyaan dashe digpaala evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 7,
+      "display": "He aavyaa dhaama thakee dharanee aaja, evo maaraa hariswaameeno darabaara...",
+      "match":   "he aavyaa dhaama thakee dharanee aaja evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 8,
+      "display": "Chaando sooraja harinee aaratee utaare, ananta brahmaanda deva harine pokaare;",
+      "match":   "chaando sooraja harinee aaratee utaare ananta brahmaanda deva harine pokaare"
+    },
+    {
+      "index": 9,
+      "display": "Ho ene vaayunaa veenzanalaa vaaya, evo maaraa hariswaameeno darabaara...",
+      "match":   "ho ene vaayunaa veenzanalaa vaaya evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 10,
+      "display": "Dole dole jyaan dashe digpaala, evo maaraa hariswaameeno darabaara...",
+      "match":   "dole dole jyaan dashe digpaala evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 11,
+      "display": "He aavyaa dhaama thakee dharanee aaja, evo maaraa hariswaameeno darabaara...",
+      "match":   "he aavyaa dhaama thakee dharanee aaja evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 12,
+      "display": "Aksharamuktone sange biraajataa, sanbandhavaalaanee sevaa sveekaarataa;",
+      "match":   "aksharamuktone sange biraajataa sanbandhavaalaanee sevaa sveekaarataa"
+    },
+    {
+      "index": 13,
+      "display": "He kare ananta jeevanaan kalyaana, evo maaraa hariswaameeno darabaara...",
+      "match":   "he kare ananta jeevanaan kalyaana evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 14,
+      "display": "Dole dole jyaan dashe digpaala, evo maaraa hariswaameeno darabaara...",
+      "match":   "dole dole jyaan dashe digpaala evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 15,
+      "display": "He aavyaa dhaama thakee dharanee aaja, evo maaraa hariswaameeno darabaara...",
+      "match":   "he aavyaa dhaama thakee dharanee aaja evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 16,
+      "display": "Dole dole jyaan dashe digpaala, evo maaraa hariswaameeno darabaara...",
+      "match":   "dole dole jyaan dashe digpaala evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 17,
+      "display": "He aavyaa dhaama thakee dharanee aaja, evo maaraa hariswaameeno darabaara...",
+      "match":   "he aavyaa dhaama thakee dharanee aaja evo maaraa hariswaameeno darabaara"
+    },
+    {
+      "index": 18,
+      "display": "Svaamee maaraa jagathee nyaaraa, karunaa aparanpaara;",
+      "match":   "svaamee maaraa jagathee nyaaraa karunaa aparanpaara"
+    },
+    {
+      "index": 19,
+      "display": "Aatmeeyataano dhodha swaamee, bhaktino bhandaara...",
+      "match":   "aatmeeyataano dhodha swaamee bhaktino bhandaara"
+    },
+    {
+      "index": 20,
+      "display": "Enaa yogamaan aave, aksharadhaama paave;",
+      "match":   "enaa yogamaan aave aksharadhaama paave"
+    },
+    {
+      "index": 21,
+      "display": "Suhrudabhaava samraata swaamee, bhoolakunhrudaya samraata...",
+      "match":   "suhrudabhaava samraata swaamee bhoolakunhrudaya samraata"
+    },
+    {
+      "index": 22,
+      "display": "Suhruda samraata hariprasaadaswaamee mahaaraajanee... Jaya...",
+      "match":   "suhruda samraata hariprasaadaswaamee mahaaraajanee jaya"
+    }
+  ]
+}

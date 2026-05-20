@@ -1,0 +1,105 @@
+{
+  "title": "Maremandir",
+  "lines": [
+    {
+      "display": "he... premataNA... premataNA... pagathAre puSpo pAtharIe heta karI",
+      "match": "he... prematana... prematana... pagathare puspo patharie heta kari",
+      "guj": "હે... પ્રેમતણા... પ્રેમતણા... પગથારે પુષ્પો પાથરીએ હેત કરી"
+    },
+    {
+      "display": "he... prema sugaMdha samIra laherAye e ja re...he mAro Atama nAce prIta karI",
+      "match": "he... prema sugamdha samira laheraye e ja re...he maro atama nace prita kari",
+      "guj": "હે... પ્રેમ સુગંધ સમીર લહેરાયે એ જ રે...હે મારો આતમ નાચે પ્રીત કરી"
+    },
+    {
+      "display": "he mAre maMdira mhAle re, basa tuM tuM tuM,",
+      "match": "he mare mamdira mhale re, basa tum tum tum,",
+      "guj": "હે મારે મંદિર મ્હાલે રે, બસ તું તું તું,"
+    },
+    {
+      "display": "mArA manano mora tuM, mArA cittano cora tuM,",
+      "match": "mara manano mora tum, mara cittano cora tum,",
+      "guj": "મારા મનનો મોર તું, મારા ચિત્તનો ચોર તું,"
+    },
+    {
+      "display": "mAruM kALajuM kore tuM, basa tuM tuM... he mAre maMdira...",
+      "match": "marum kalajum kore tum, basa tum tum... he mare mamdira...",
+      "guj": "મારું કાળજું કોરે તું, બસ તું તું... હે મારે મંદિર..."
+    },
+    {
+      "display": "mArI masta majA re, basa tuM tuM tuM,",
+      "match": "mari masta maja re, basa tum tum tum,",
+      "guj": "મારી મસ્ત મજા રે, બસ તું તું તું,"
+    },
+    {
+      "display": "mArA vyomano sUraja tuM, zItala zaradacaMdra tuM,",
+      "match": "mara vyomano suraja tum, zitala zaradacamdra tum,",
+      "guj": "મારા વ્યોમનો સૂરજ તું, શીતલ શરદચંદ્ર તું,"
+    },
+    {
+      "display": "mAro dhruvatAraka tuM, basa tuM tuM tuM...",
+      "match": "maro dhruvataraka tum, basa tum tum tum...",
+      "guj": "મારો ધ્રુવતારક તું, બસ તું તું તું..."
+    },
+    {
+      "display": "he... mAre maMdira...",
+      "match": "he... mare mamdira...",
+      "guj": "હે... મારે મંદિર..."
+    },
+    {
+      "display": "mArA sukhano samIra re, basa tuM tuM tuM,",
+      "match": "mara sukhano samira re, basa tum tum tum,",
+      "guj": "મારા સુખનો સમીર રે, બસ તું તું તું,"
+    },
+    {
+      "display": "mArA sukhanuM vAdaLa tuM, mArA sukhanI varSA tuM,",
+      "match": "mara sukhanum vadala tum, mara sukhani varsa tum,",
+      "guj": "મારા સુખનું વાદળ તું, મારા સુખની વર્ષા તું,"
+    },
+    {
+      "display": "mAro sukha kalApI tuM, basa tuM tuM tuM...",
+      "match": "maro sukha kalapi tum, basa tum tum tum...",
+      "guj": "મારો સુખ કલાપી તું, બસ તું તું તું..."
+    },
+    {
+      "display": "he... mAre maMdira...",
+      "match": "he... mare mamdira...",
+      "guj": "હે... મારે મંદિર..."
+    },
+    {
+      "display": "mAro jIvana-sAgara re, basa tuM tuM tuM,",
+      "match": "maro jivana-sagara re, basa tum tum tum,",
+      "guj": "મારો જીવન-સાગર રે, બસ તું તું તું,"
+    },
+    {
+      "display": "mArI jIvananaiyA tuM, mAro jIvana nAvika tuM,",
+      "match": "mari jivananaiya tum, maro jivana navika tum,",
+      "guj": "મારી જીવનનૈયા તું, મારો જીવન નાવિક તું,"
+    },
+    {
+      "display": "mAro jIvanaAro tuM, basa tuM tuM tuM...",
+      "match": "maro jivanaaro tum, basa tum tum tum...",
+      "guj": "મારો જીવનઆરો તું, બસ તું તું તું..."
+    },
+    {
+      "display": "he mAre maMdira mhAle re, basa tuM tuM tuM,",
+      "match": "he mare mamdira mhale re, basa tum tum tum,",
+      "guj": "હે મારે મંદિર મ્હાલે રે, બસ તું તું તું,"
+    },
+    {
+      "display": "mArA manano mora tuM, mArA cittano cora tuM,",
+      "match": "mara manano mora tum, mara cittano cora tum,",
+      "guj": "મારા મનનો મોર તું, મારા ચિત્તનો ચોર તું,"
+    },
+    {
+      "display": "mAruM kALajuM kore tuM, basa tuM tuM...",
+      "match": "marum kalajum kore tum, basa tum tum...",
+      "guj": "મારું કાળજું કોરે તું, બસ તું તું..."
+    },
+    {
+      "display": "he... mAre maMdira...",
+      "match": "he... mare mamdira...",
+      "guj": "હે... મારે મંદિર..."
+    }
+  ]
+}

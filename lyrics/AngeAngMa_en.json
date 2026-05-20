@@ -1,0 +1,105 @@
+{
+  "title": "Angeangma",
+  "lines": [
+    {
+      "display": "aMgeaMgamAM mahArAja dhArI pragaTyA hariprasAda...",
+      "match": "amgeamgamam maharaja dhari pragatya hariprasada...",
+      "guj": "અંગેઅંગમાં મહારાજ ધારી પ્રગટ્યા હરિપ્રસાદ..."
+    },
+    {
+      "display": "Asoja gAmamAM pragaTa thayA emAM rahe sAkSAt mahArAja...!",
+      "match": "asoja gamamam pragata thaya emam rahe saksat maharaja...!",
+      "guj": "આસોજ ગામમાં પ્રગટ થયા એમાં રહે સાક્ષાત્ મહારાજ...!"
+    },
+    {
+      "display": "mIThI mIThI vAtalaDI enA bolavAnA laTakA hajAra...",
+      "match": "mithi mithi vataladi ena bolavana lataka hajara...",
+      "guj": "મીઠી મીઠી વાતલડી એના બોલવાના લટકા હજાર..."
+    },
+    {
+      "display": "sarakhe sarakhA mukto sarve AnaMda karatA Aja...",
+      "match": "sarakhe sarakha mukto sarve anamda karata aja...",
+      "guj": "સરખે સરખા મુક્તો સર્વે આનંદ કરતા આજ..."
+    },
+    {
+      "display": "aMgeaMgamAM...",
+      "match": "amgeamgamam...",
+      "guj": "અંગેઅંગમાં..."
+    },
+    {
+      "display": "jevI mahArAje guNAtItane dIkSA dIdhI...",
+      "match": "jevi maharaje gunatitane diksa didhi...",
+      "guj": "જેવી મહારાજે ગુણાતીતને દીક્ષા દીધી..."
+    },
+    {
+      "display": "evI yogIe svAmiharine dIkSA dIdhI...",
+      "match": "evi yogie svamiharine diksa didhi...",
+      "guj": "એવી યોગીએ સ્વામિહરિને દીક્ષા દીધી..."
+    },
+    {
+      "display": "he... tuM je dhAre te thAya ane tuM je kahe te karAya...",
+      "match": "he... tum je dhare te thaya ane tum je kahe te karaya...",
+      "guj": "હે... તું જે ધારે તે થાય અને તું જે કહે તે કરાય..."
+    },
+    {
+      "display": "evI samajaNa tuM Apaje amane... evI karuM prArthanA...",
+      "match": "evi samajana tum apaje amane... evi karum prarthana...",
+      "guj": "એવી સમજણ તું આપજે અમને... એવી કરું પ્રાર્થના..."
+    },
+    {
+      "display": "he... sAta sAkarano kaTako tArI vANImAM amRtadhAra",
+      "match": "he... sata sakarano katako tari vanimam amrtadhara",
+      "guj": "હે... સાત સાકરનો કટકો તારી વાણીમાં અમૃતધાર"
+    },
+    {
+      "display": "sarakhe sarakhA mukto sarve AnaMda karatA Aja...",
+      "match": "sarakhe sarakha mukto sarve anamda karata aja...",
+      "guj": "સરખે સરખા મુક્તો સર્વે આનંદ કરતા આજ..."
+    },
+    {
+      "display": "aMgeaMgamAM...",
+      "match": "amgeamgamam...",
+      "guj": "અંગેઅંગમાં..."
+    },
+    {
+      "display": "rUpano re kaTako... mahArAja jevo...",
+      "match": "rupano re katako... maharaja jevo...",
+      "guj": "રૂપનો રે કટકો... મહારાજ જેવો..."
+    },
+    {
+      "display": "tArI AMkhano re chaTako... mahArAja jevo...",
+      "match": "tari amkhano re chatako... maharaja jevo...",
+      "guj": "તારી આંખનો રે છટકો... મહારાજ જેવો..."
+    },
+    {
+      "display": "tAro bolavAno laTako... mahArAja jevo...",
+      "match": "taro bolavano latako... maharaja jevo...",
+      "guj": "તારો બોલવાનો લટકો... મહારાજ જેવો..."
+    },
+    {
+      "display": "are vAha re tAro laTako... mahArAja jevo...",
+      "match": "are vaha re taro latako... maharaja jevo...",
+      "guj": "અરે વાહ રે તારો લટકો... મહારાજ જેવો..."
+    },
+    {
+      "display": "he... neNale camake vIjalaDI tArI pAMpaNano palakAra...",
+      "match": "he... nenale camake vijaladi tari pampanano palakara...",
+      "guj": "હે... નેણલે ચમકે વીજલડી તારી પાંપણનો પલકાર..."
+    },
+    {
+      "display": "tAruM mukhalaDuM malakAtuM mAre haiye thanak thana thAya...",
+      "match": "tarum mukhaladum malakatum mare haiye thanak thana thaya...",
+      "guj": "તારું મુખલડું મલકાતું મારે હૈયે થનક્ થન થાય..."
+    },
+    {
+      "display": "he ! bhagavAMdhArI pAgha paherI AvyA zrIhari sAkSAt...!",
+      "match": "he ! bhagavamdhari pagha paheri avya zrihari saksat...!",
+      "guj": "હે ! ભગવાંધારી પાઘ પહેરી આવ્યા શ્રીહરિ સાક્ષાત્...!"
+    },
+    {
+      "display": "sarakhe sarakhA mukto sarve AnaMda karatA Aja...aMgeaMgamAM...",
+      "match": "sarakhe sarakha mukto sarve anamda karata aja...amgeamgamam...",
+      "guj": "સરખે સરખા મુક્તો સર્વે આનંદ કરતા આજ...અંગેઅંગમાં..."
+    }
+  ]
+}
