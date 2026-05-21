@@ -1,0 +1,182 @@
+.display-root {
+  position: fixed;
+  inset: 0;
+  background: #060608;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Ambient golden radial glow behind current line */
+.ambient-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70vw;
+  height: 50vh;
+  background: radial-gradient(ellipse at center,
+    rgba(180, 130, 40, 0.06) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Subtle top vignette */
+.display-root::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(6,6,8,0.6) 0%, transparent 20%, transparent 80%, rgba(6,6,8,0.8) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.lyric-stage {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(16px, 2.5vh, 36px);
+  width: 92vw;
+  max-width: 1400px;
+  padding: 0 4vw;
+  transition: opacity 0.18s ease;
+}
+
+.lyric-stage.fading {
+  opacity: 0;
+}
+
+.line-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  text-align: center;
+  width: 100%;
+  justify-content: center;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.line-text {
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
+.line-marker {
+  font-size: clamp(18px, 2vw, 32px);
+  color: var(--gold);
+  opacity: 0.8;
+  flex-shrink: 0;
+}
+
+/* Current line */
+.line-current .line-text {
+  font-size: clamp(36px, 5.5vw, 82px);
+  font-weight: 400;
+  color: var(--white);
+  text-shadow:
+    0 0 60px rgba(212,175,100,0.15),
+    0 2px 8px rgba(0,0,0,0.6);
+}
+
+/* Previous line */
+.line-prev .line-text {
+  font-size: clamp(20px, 2.8vw, 46px);
+  font-weight: 300;
+  font-style: italic;
+  color: var(--dimmer);
+}
+
+/* Next 1 */
+.line-next1 .line-text {
+  font-size: clamp(22px, 3vw, 50px);
+  font-weight: 300;
+  color: var(--dim);
+}
+
+/* Next 2 */
+.line-next2 .line-text {
+  font-size: clamp(18px, 2.4vw, 38px);
+  font-weight: 300;
+  color: rgba(245,240,232,0.12);
+}
+
+/* Decorative horizontal rule around current */
+.line-current {
+  position: relative;
+}
+
+.line-current::before,
+.line-current::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40vw;
+  height: 1px;
+  background: linear-gradient(to right,
+    transparent,
+    var(--gold-dim) 30%,
+    var(--gold-dim) 70%,
+    transparent
+  );
+  opacity: 0.5;
+}
+
+.line-current::before { top: -clamp(10px, 1.5vh, 20px); }
+.line-current::after  { bottom: -clamp(10px, 1.5vh, 20px); }
+
+/* Line counter */
+.line-counter {
+  position: fixed;
+  bottom: 24px;
+  right: 32px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  color: rgba(245,240,232,0.2);
+  z-index: 10;
+}
+
+/* ── Connecting state ─── */
+.display-connecting,
+.display-waiting {
+  background: #060608;
+}
+
+.connecting-pulse,
+.waiting-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.om,
+.waiting-om {
+  font-family: var(--font-display);
+  font-size: clamp(64px, 12vw, 160px);
+  color: var(--gold);
+  opacity: 0.25;
+  animation: pulse 3s ease-in-out infinite;
+  line-height: 1;
+}
+
+.waiting-text {
+  font-family: var(--font-display);
+  font-size: clamp(16px, 2vw, 28px);
+  font-style: italic;
+  color: rgba(245,240,232,0.25);
+  letter-spacing: 0.25em;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.2; }
+  50%       { opacity: 0.45; }
+}
