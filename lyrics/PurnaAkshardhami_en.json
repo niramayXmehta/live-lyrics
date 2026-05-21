@@ -2,193 +2,219 @@
   "title": "Purnaakshardhami",
   "lines": [
     {
-      "display": "hari hari hari hari... hari hari hari hari...",
-      "match": "hari hari hari hari... hari hari hari hari...",
+      "display": "Hari Hari Hari Hari... Hari Hari Hari Hari...",
       "guj": "હરિ હરિ હરિ હરિ... હરિ હરિ હરિ હરિ..."
     },
     {
-      "display": "hari hari hari hari... hari hari hari hari...",
-      "match": "hari hari hari hari... hari hari hari hari...",
+      "display": "Hari Hari Hari Hari... Hari Hari Hari Hari...",
       "guj": "હરિ હરિ હરિ હરિ... હરિ હરિ હરિ હરિ..."
     },
     {
-      "display": "pUrNa akSaradhAmI, hariprasAda svAmI... (2)",
-      "match": "purna aksaradhami, hariprasada svami... (2)",
-      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદ સ્વામી... (૨)"
+      "display": "Purna akshardhami, Hariprasad Swami...",
+      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદ સ્વામી..."
     },
     {
-      "display": "harino prasAda che, prabodhajIvana svAmI...(2)",
-      "match": "harino prasada che, prabodhajivana svami...(2)",
-      "guj": "હરિનો પ્રસાદ છે, પ્રબોધજીવન સ્વામી...(૨)"
+      "display": "Purna akshardhami, Hariprasad Swami...",
+      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદ સ્વામી..."
     },
     {
-      "display": "pUrNa akSaradhAmI, hariprasAda svAmI... (2)",
-      "match": "purna aksaradhami, hariprasada svami... (2)",
-      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદ સ્વામી... (૨)"
+      "display": "Hari no prasad chhe, Prabodhjivan Swami...",
+      "guj": "હરિનો પ્રસાદ છે, પ્રબોધજીવન સ્વામી..."
     },
     {
-      "display": "harino prasAda che, prabodhajIvana svAmI... (2)",
-      "match": "harino prasada che, prabodhajivana svami... (2)",
-      "guj": "હરિનો પ્રસાદ છે, પ્રબોધજીવન સ્વામી... (૨)"
+      "display": "Hari no prasad chhe, Prabodhjivan Swami...",
+      "guj": "હરિનો પ્રસાદ છે, પ્રબોધજીવન સ્વામી..."
     },
     {
-      "display": "he... rome rome tame harine dhArIne, vicaro cho sadAya (2)",
-      "match": "he... rome rome tame harine dharine, vicaro cho sadaya (2)",
-      "guj": "હે... રોમે રોમે તમે હરિને ધારીને, વિચરો છો સદાય (૨)"
+      "display": "Purna akshardhami, Hariprasad Swami...",
+      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદ સ્વામી..."
     },
     {
-      "display": "he... harinAM tame lADakavAyAM, harimAM cho sadAya (2)",
-      "match": "he... harinam tame ladakavayam, harimam cho sadaya (2)",
-      "guj": "હે... હરિનાં તમે લાડકવાયાં, હરિમાં છો સદાય (૨)"
+      "display": "Purna akshardhami, Hariprasad Swami...",
+      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદ સ્વામી..."
     },
     {
-      "display": "he harihRdaya tame, he haridhAraka tame...",
-      "match": "he harihrdaya tame, he haridharaka tame...",
+      "display": "Hari no prasad chhe, Prabodhjivan Swami...",
+      "guj": "હરિનો પ્રસાદ છે, પ્રબોધજીવન સ્વામી..."
+    },
+    {
+      "display": "Hari no prasad chhe, Prabodhjivan Swami...",
+      "guj": "હરિનો પ્રસાદ છે, પ્રબોધજીવન સ્વામી..."
+    },
+    {
+      "display": "He... Rome rome tame hari ne dhari ne, vicharo chho saday",
+      "guj": "હે... રોમે રોમે તમે હરિને ધારીને, વિચરો છો સદાય"
+    },
+    {
+      "display": "He... Rome rome tame hari ne dhari ne, vicharo chho saday",
+      "guj": "હે... રોમે રોમે તમે હરિને ધારીને, વિચરો છો સદાય"
+    },
+    {
+      "display": "He... Hari na tame ladakvaya, hari ma chho saday",
+      "guj": "હે... હરિનાં તમે લાડકવાયાં, હરિમાં છો સદાય"
+    },
+    {
+      "display": "He... Hari na tame ladakvaya, hari ma chho saday",
+      "guj": "હે... હરિનાં તમે લાડકવાયાં, હરિમાં છો સદાય"
+    },
+    {
+      "display": "He Harihriday tame, he haridharak tame...",
       "guj": "હે હરિહૃદય તમે, હે હરિધારક તમે..."
     },
     {
-      "display": "he harihRdaya tame, he haridhAraka tame...",
-      "match": "he harihrdaya tame, he haridharaka tame...",
+      "display": "He Harihriday tame, he haridharak tame...",
       "guj": "હે હરિહૃદય તમે, હે હરિધારક તમે..."
     },
     {
-      "display": "pUrNa akSaradhAmI, hariprasAda svAmI... (2)",
-      "match": "purna aksaradhami, hariprasada svami... (2)",
-      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદ સ્વામી... (૨)"
+      "display": "Purna akshardhami, Hariprasad Swami...",
+      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદ સ્વામી..."
     },
     {
-      "display": "karuNAnuM svarUpa che, prabodhajIvana svAmI...",
-      "match": "karunanum svarupa che, prabodhajivana svami...",
+      "display": "Purna akshardhami, Hariprasad Swami...",
+      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદ સ્વામી..."
+    },
+    {
+      "display": "Karuna nu swaroop chhe, Prabodhjivan Swami...",
       "guj": "કરુણાનું સ્વરૂપ છે, પ્રબોધજીવન સ્વામી..."
     },
     {
-      "display": "he... karuNAnuM svarUpa che, prabodhajIvana svAmI...",
-      "match": "he... karunanum svarupa che, prabodhajivana svami...",
+      "display": "He... Karuna nu swaroop chhe, Prabodhjivan Swami...",
       "guj": "હે... કરુણાનું સ્વરૂપ છે, પ્રબોધજીવન સ્વામી..."
     },
     {
-      "display": "he... anaMta brahmAMDonA nAtha chatAMya, dAsa banyA cho sadAya (2)",
-      "match": "he... anamta brahmamdona natha chatamya, dasa banya cho sadaya (2)",
-      "guj": "હે... અનંત બ્રહ્માંડોના નાથ છતાંય, દાસ બન્યા છો સદાય (૨)"
+      "display": "He... Anant brahmandona nath chhatay, das banya chho saday",
+      "guj": "હે... અનંત બ્રહ્માંડોના નાથ છતાંય, દાસ બન્યા છો સદાય"
     },
     {
-      "display": "badhAnuM badhuM jANavA chatAMye, sahune biradAvyA sadAya (2)",
-      "match": "badhanum badhum janava chatamye, sahune biradavya sadaya (2)",
-      "guj": "બધાનું બધું જાણવા છતાંયે, સહુને બિરદાવ્યા સદાય (૨)"
+      "display": "He... Anant brahmandona nath chhatay, das banya chho saday",
+      "guj": "હે... અનંત બ્રહ્માંડોના નાથ છતાંય, દાસ બન્યા છો સદાય"
     },
     {
-      "display": "he hari ! suhRda tame, dAsanA dAsa tame...",
-      "match": "he hari ! suhrda tame, dasana dasa tame...",
+      "display": "Badhanu badhu janava chhataye, sahu ne biradavya saday",
+      "guj": "બધાનું બધું જાણવા છતાંયે, સહુને બિરદાવ્યા સદાય"
+    },
+    {
+      "display": "Badhanu badhu janava chhataye, sahu ne biradavya saday",
+      "guj": "બધાનું બધું જાણવા છતાંયે, સહુને બિરદાવ્યા સદાય"
+    },
+    {
+      "display": "He Hari! Suhrud tame, das na das tame...",
       "guj": "હે હરિ ! સુહૃદ તમે, દાસના દાસ તમે..."
     },
     {
-      "display": "he hari ! suhRda tame, dAsanA dAsa tame...",
-      "match": "he hari ! suhrda tame, dasana dasa tame...",
+      "display": "He Hari! Suhrud tame, das na das tame...",
       "guj": "હે હરિ ! સુહૃદ તમે, દાસના દાસ તમે..."
     },
     {
-      "display": "pUrNa akSaradhAmI, hariprasAda svAmI...(2)",
-      "match": "purna aksaradhami, hariprasada svami...(2)",
-      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદ સ્વામી...(૨)"
+      "display": "Purna akshardhami, Hariprasad Swami...",
+      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદ સ્વામી..."
     },
     {
-      "display": "nirmAnI svarUpa che, prabodhajIvana svAmI...",
-      "match": "nirmani svarupa che, prabodhajivana svami...",
+      "display": "Purna akshardhami, Hariprasad Swami...",
+      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદ સ્વામી..."
+    },
+    {
+      "display": "Nirmani swaroop chhe, Prabodhjivan Swami...",
       "guj": "નિર્માની સ્વરૂપ છે, પ્રબોધજીવન સ્વામી..."
     },
     {
-      "display": "he... nirmAnI svarUpa che, prabodhajIvana svAmI...",
-      "match": "he... nirmani svarupa che, prabodhajivana svami...",
+      "display": "He... Nirmani swaroop chhe, Prabodhjivan Swami...",
       "guj": "હે... નિર્માની સ્વરૂપ છે, પ્રબોધજીવન સ્વામી..."
     },
     {
-      "display": "he ne’ti ne’ti zabdomAM tamAro, mahimA na samAya...(2)",
-      "match": "he ne’ti ne’ti zabdomam tamaro, mahima na samaya...(2)",
-      "guj": "હે ને’તિ ને’તિ શબ્દોમાં તમારો, મહિમા ન સમાય...(૨)"
+      "display": "He neti neti shabdo ma tamaro, mahima na samay...",
+      "guj": "હે ને’તિ ને’તિ શબ્દોમાં તમારો, મહિમા ન સમાય..."
     },
     {
-      "display": "tame’ya na pAmo pAra to mujathI... (2) kema re pamAya ?",
-      "match": "tame’ya na pamo para to mujathi... (2) kema re pamaya ?",
-      "guj": "તમે’ય ન પામો પાર તો મુજથી... (૨) કેમ રે પમાય ?"
+      "display": "He neti neti shabdo ma tamaro, mahima na samay...",
+      "guj": "હે ને’તિ ને’તિ શબ્દોમાં તમારો, મહિમા ન સમાય..."
     },
     {
-      "display": "he hari-svarUpa tame, he hari-mUrata tame...",
-      "match": "he hari-svarupa tame, he hari-murata tame...",
+      "display": "Tamey na pamo par to muj thi... kem re pamay?",
+      "guj": "તમે’ય ન પામો પાર તો મુજથી... કેમ રે પમાય ?"
+    },
+    {
+      "display": "Tamey na pamo par to muj thi... kem re pamay?",
+      "guj": "તમે’ય ન પામો પાર તો મુજથી... કેમ રે પમાય ?"
+    },
+    {
+      "display": "He Hari-swaroop tame, he Hari-moorat tame...",
       "guj": "હે હરિ-સ્વરૂપ તમે, હે હરિ-મૂરત તમે..."
     },
     {
-      "display": "he hari-svarUpa tame, he hari-mUrata tame...",
-      "match": "he hari-svarupa tame, he hari-murata tame...",
+      "display": "He Hari-swaroop tame, he Hari-moorat tame...",
       "guj": "હે હરિ-સ્વરૂપ તમે, હે હરિ-મૂરત તમે..."
     },
     {
-      "display": "pUrNa akSaradhAmI, hariprasAdasvAmI...(2)",
-      "match": "purna aksaradhami, hariprasadasvami...(2)",
-      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદસ્વામી...(૨)"
+      "display": "Purna akshardhami, Hariprasadswami...",
+      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદસ્વામી..."
     },
     {
-      "display": "mahimAnuM svarUpa che, prabodhajIvana svAmI...",
-      "match": "mahimanum svarupa che, prabodhajivana svami...",
+      "display": "Purna akshardhami, Hariprasadswami...",
+      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદસ્વામી..."
+    },
+    {
+      "display": "Mahima nu swaroop chhe, Prabodhjivan Swami...",
       "guj": "મહિમાનું સ્વરૂપ છે, પ્રબોધજીવન સ્વામી..."
     },
     {
-      "display": "mahimAnuM svarUpa che, prabodhajIvana svAmI...",
-      "match": "mahimanum svarupa che, prabodhajivana svami...",
+      "display": "Mahima nu swaroop chhe, Prabodhjivan Swami...",
       "guj": "મહિમાનું સ્વરૂપ છે, પ્રબોધજીવન સ્વામી..."
     },
     {
-      "display": "he yAvat‌caMdra dIvAkarau ema, rahyA cho pragaTa akhaMDa (2)",
-      "match": "he yavat‌camdra divakarau ema, rahya cho pragata akhamda (2)",
-      "guj": "હે યાવત્‌ચંદ્ર દીવાકરૌ એમ, રહ્યા છો પ્રગટ અખંડ (૨)"
+      "display": "He yavat chandra divakarau em, rahya chho pragat akhand",
+      "guj": "હે યાવત્‌ચંદ્ર દીવાકરૌ એમ, રહ્યા છો પ્રગટ અખંડ"
     },
     {
-      "display": "enA e ja tame sahajAnaMda, e ja guNAtItAnaMda (2)",
-      "match": "ena e ja tame sahajanamda, e ja gunatitanamda (2)",
-      "guj": "એના એ જ તમે સહજાનંદ, એ જ ગુણાતીતાનંદ (૨)"
+      "display": "He yavat chandra divakarau em, rahya chho pragat akhand",
+      "guj": "હે યાવત્‌ચંદ્ર દીવાકરૌ એમ, રહ્યા છો પ્રગટ અખંડ"
     },
     {
-      "display": "mArAM mahArAja tame, mArAM svAmIjI tame...",
-      "match": "maram maharaja tame, maram svamiji tame...",
+      "display": "Ena e j tame Sahajanand, e j Gunatitanand",
+      "guj": "એના એ જ તમે સહજાનંદ, એ જ ગુણાતીતાનંદ"
+    },
+    {
+      "display": "Ena e j tame Sahajanand, e j Gunatitanand",
+      "guj": "એના એ જ તમે સહજાનંદ, એ જ ગુણાતીતાનંદ"
+    },
+    {
+      "display": "Mara Maharaj tame, mara Swamiji tame...",
       "guj": "મારાં મહારાજ તમે, મારાં સ્વામીજી તમે..."
     },
     {
-      "display": "hariprasAdajI tame, prabodhajIvanajI tame...",
-      "match": "hariprasadaji tame, prabodhajivanaji tame...",
+      "display": "Hariprasadji tame, Prabodhjivanji tame...",
       "guj": "હરિપ્રસાદજી તમે, પ્રબોધજીવનજી તમે..."
     },
     {
-      "display": "pUrNa akSaradhAmI, hariprasAdasvAmI... (2)",
-      "match": "purna aksaradhami, hariprasadasvami... (2)",
-      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદસ્વામી... (૨)"
+      "display": "Purna akshardhami, Hariprasadswami...",
+      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદસ્વામી..."
     },
     {
-      "display": "guNAtIta svarUpa che, prabodhajIvana svAmI...",
-      "match": "gunatita svarupa che, prabodhajivana svami...",
+      "display": "Purna akshardhami, Hariprasadswami...",
+      "guj": "પૂર્ણ અક્ષરધામી, હરિપ્રસાદસ્વામી..."
+    },
+    {
+      "display": "Gunatit swaroop chhe, Prabodhjivan Swami...",
       "guj": "ગુણાતીત સ્વરૂપ છે, પ્રબોધજીવન સ્વામી..."
     },
     {
-      "display": "guNAtIta svarUpa che, prabodhajIvana svAmI...",
-      "match": "gunatita svarupa che, prabodhajivana svami...",
+      "display": "Gunatit swaroop chhe, Prabodhjivan Swami...",
       "guj": "ગુણાતીત સ્વરૂપ છે, પ્રબોધજીવન સ્વામી..."
     },
     {
-      "display": "hari hari hari hari... hari hari hari hari...",
-      "match": "hari hari hari hari... hari hari hari hari...",
+      "display": "Hari Hari Hari Hari... Hari Hari Hari Hari...",
       "guj": "હરિ હરિ હરિ હરિ... હરિ હરિ હરિ હરિ..."
     },
     {
-      "display": "hari hari hari hari... hari hari hari hari...",
-      "match": "hari hari hari hari... hari hari hari hari...",
+      "display": "Hari Hari Hari Hari... Hari Hari Hari Hari...",
       "guj": "હરિ હરિ હરિ હરિ... હરિ હરિ હરિ હરિ..."
     },
     {
-      "display": "hari hari hari hari... hari hari hari hari...",
-      "match": "hari hari hari hari... hari hari hari hari...",
+      "display": "Hari Hari Hari Hari... Hari Hari Hari Hari...",
       "guj": "હરિ હરિ હરિ હરિ... હરિ હરિ હરિ હરિ..."
     },
     {
-      "display": "hari hari hari hari... hari hari hari hari...",
-      "match": "hari hari hari hari... hari hari hari hari...",
+      "display": "Hari Hari Hari Hari... Hari Hari Hari Hari...",
       "guj": "હરિ હરિ હરિ હરિ... હરિ હરિ હરિ હરિ..."
     }
   ]

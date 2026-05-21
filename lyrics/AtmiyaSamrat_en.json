@@ -2,138 +2,159 @@
   "title": "Atmiyasamrat",
   "lines": [
     {
-      "display": "he AtmIyasamrATa, tuM suhRdabhAva sAkSAt",
-      "match": "he atmiyasamrata, tum suhrdabhava saksat",
+      "display": "He atmiyasamrat, tu suhrudbhav sakshat",
       "guj": "હે આત્મીયસમ્રાટ, તું સુહૃદભાવ સાક્ષાત્"
     },
     {
-      "display": "tuM ama jIvana AdhAra, tAro mahimA aparaMpAra...",
-      "match": "tum ama jivana adhara, taro mahima aparampara...",
+      "display": "Tu am jivan adhar, taro mahima aparampar...",
       "guj": "તું અમ જીવન આધાર, તારો મહિમા અપરંપાર..."
     },
     {
-      "display": "svAmi, samaruM aho dinarAta...!",
-      "match": "svami, samarum aho dinarata...!",
+      "display": "Swami, samaru aho dinrat...!",
       "guj": "સ્વામિ, સમરું અહો દિનરાત...!"
     },
     {
-      "display": "nA zabdomAM samAya, nA lekhinIthI lakhAya",
-      "match": "na zabdomam samaya, na lekhinithi lakhaya",
+      "display": "Na shabdo ma samay, na lekhini thi lakhay",
       "guj": "ના શબ્દોમાં સમાય, ના લેખિનીથી લખાય"
     },
     {
-      "display": "mana-buddhi mauna banI jAya, tuM to kema karI rIjhI jAya...!",
-      "match": "mana-buddhi mauna bani jaya, tum to kema kari rijhi jaya...!",
+      "display": "Man-buddhi maun bani jay, tu to kem kari rizi jay...!",
       "guj": "મન-બુદ્ધિ મૌન બની જાય, તું તો કેમ કરી રીઝી જાય...!"
     },
     {
-      "display": "svAmi, kema karI rIjhI jAya...!",
-      "match": "svami, kema kari rijhi jaya...!",
+      "display": "Swami, kem kari rizi jay...!",
       "guj": "સ્વામિ, કેમ કરી રીઝી જાય...!"
     },
     {
-      "display": "he AtmIyasamrATa...",
-      "match": "he atmiyasamrata...",
-      "guj": "હે આત્મીયસમ્રાટ..."
-    },
-    {
-      "display": "joyA nathI teM kyAreya, ama saunA doSa-svabhAva...",
-      "match": "joya nathi tem kyareya, ama sauna dosa-svabhava...",
-      "guj": "જોયા નથી તેં ક્યારેય, અમ સૌના દોષ-સ્વભાવ..."
-    },
-    {
-      "display": "teM kevaLa prema vahAvyo, saMbaMdhamAM gayo khovAya...",
-      "match": "tem kevala prema vahavyo, sambamdhamam gayo khovaya...",
-      "guj": "તેં કેવળ પ્રેમ વહાવ્યો, સંબંધમાં ગયો ખોવાય..."
-    },
-    {
-      "display": "khAnadAnI tArI ad‌bhuta, khamIra na tAruM kaLAya...",
-      "match": "khanadani tari ad‌bhuta, khamira na tarum kalaya...",
-      "guj": "ખાનદાની તારી અદ્‌ભુત, ખમીર ન તારું કળાય..."
-    },
-    {
-      "display": "tArI mastI, tArI dhIraja, tArI prIti, tArI garaja...",
-      "match": "tari masti, tari dhiraja, tari priti, tari garaja...",
-      "guj": "તારી મસ્તી, તારી ધીરજ, તારી પ્રીતિ, તારી ગરજ..."
-    },
-    {
-      "display": "tArI karuNA aparaMpAra...",
-      "match": "tari karuna aparampara...",
-      "guj": "તારી કરુણા અપરંપાર..."
-    },
-    {
-      "display": "he AtmIyasamrATa...",
-      "match": "he atmiyasamrata...",
-      "guj": "હે આત્મીયસમ્રાટ..."
-    },
-    {
-      "display": "AtmIya zrvAsa che tAro, AtmIyatA bharI vANI...",
-      "match": "atmiya zrvasa che taro, atmiyata bhari vani...",
-      "guj": "આત્મીય શ્ર્વાસ છે તારો, આત્મીયતા ભરી વાણી..."
-    },
-    {
-      "display": "AtmIya prANadulAro, tuM mUrti AtmIyatAnI...",
-      "match": "atmiya pranadularo, tum murti atmiyatani...",
-      "guj": "આત્મીય પ્રાણદુલારો, તું મૂર્તિ આત્મીયતાની..."
-    },
-    {
-      "display": "tArA pagale pagale prasaratI, saurabha to AtmIyatAnI...",
-      "match": "tara pagale pagale prasarati, saurabha to atmiyatani...",
-      "guj": "તારા પગલે પગલે પ્રસરતી, સૌરભ તો આત્મીયતાની..."
-    },
-    {
-      "display": "kalpanAtIta, tAro bhIDo, tuM AtmIyasvarUpa sauno...",
-      "match": "kalpanatita, taro bhido, tum atmiyasvarupa sauno...",
-      "guj": "કલ્પનાતીત, તારો ભીડો, તું આત્મીયસ્વરૂપ સૌનો..."
-    },
-    {
-      "display": "tuM AtmIyasiMdhu amApa...",
-      "match": "tum atmiyasimdhu amapa...",
-      "guj": "તું આત્મીયસિંધુ અમાપ..."
-    },
-    {
-      "display": "he AtmIyasamrATa...",
-      "match": "he atmiyasamrata...",
-      "guj": "હે આત્મીયસમ્રાટ..."
-    },
-    {
-      "display": "AtmIya tAruM darzana, AtmIyatA tava jIvana...",
-      "match": "atmiya tarum darzana, atmiyata tava jivana...",
-      "guj": "આત્મીય તારું દર્શન, આત્મીયતા તવ જીવન..."
-    },
-    {
-      "display": "AtmIyatAmAM svAmI, teM kIdhuM saghaLuM samarpaNa...",
-      "match": "atmiyatamam svami, tem kidhum saghalum samarpana...",
-      "guj": "આત્મીયતામાં સ્વામી, તેં કીધું સઘળું સમર્પણ..."
-    },
-    {
-      "display": "bhUlakAM thaIne rahIe to, banI jAya AtmIya jIvana...",
-      "match": "bhulakam thaine rahie to, bani jaya atmiya jivana...",
-      "guj": "ભૂલકાં થઈને રહીએ તો, બની જાય આત્મીય જીવન..."
-    },
-    {
-      "display": "hAza tArI maLI jAe, he svAmi, tuM rIjhI jAye...",
-      "match": "haza tari mali jae, he svami, tum rijhi jaye...",
-      "guj": "હાશ તારી મળી જાએ, હે સ્વામિ, તું રીઝી જાયે..."
-    },
-    {
-      "display": "evI suruci pragaTAva...",
-      "match": "evi suruci pragatava...",
-      "guj": "એવી સુરુચિ પ્રગટાવ..."
-    },
-    {
-      "display": "he AtmIyasamrATa, tuM suhRdabhAva sAkSAt",
-      "match": "he atmiyasamrata, tum suhrdabhava saksat",
+      "display": "He atmiyasamrat, tu suhrudbhav sakshat",
       "guj": "હે આત્મીયસમ્રાટ, તું સુહૃદભાવ સાક્ષાત્"
     },
     {
-      "display": "tuM ama jIvana AdhAra, tAro mahimA aparaMpAra...",
-      "match": "tum ama jivana adhara, taro mahima aparampara...",
+      "display": "Tu am jivan adhar, taro mahima aparampar...",
       "guj": "તું અમ જીવન આધાર, તારો મહિમા અપરંપાર..."
     },
     {
-      "display": "svAmi, samaruM aho dinarAta...!",
-      "match": "svami, samarum aho dinarata...!",
+      "display": "Swami, samaru aho dinrat...!",
+      "guj": "સ્વામિ, સમરું અહો દિનરાત...!"
+    },
+    {
+      "display": "Joya nathi te kyarey, am sau na dosh-swabhav...",
+      "guj": "જોયા નથી તેં ક્યારેય, અમ સૌના દોષ-સ્વભાવ..."
+    },
+    {
+      "display": "Joya nathi te kyarey, am sau na dosh-swabhav...",
+      "guj": "જોયા નથી તેં ક્યારેય, અમ સૌના દોષ-સ્વભાવ..."
+    },
+    {
+      "display": "Te keval prem vahavyo, sambandh ma gayo khovay...",
+      "guj": "તેં કેવળ પ્રેમ વહાવ્યો, સંબંધમાં ગયો ખોવાય..."
+    },
+    {
+      "display": "Te keval prem vahavyo, sambandh ma gayo khovay...",
+      "guj": "તેં કેવળ પ્રેમ વહાવ્યો, સંબંધમાં ગયો ખોવાય..."
+    },
+    {
+      "display": "Khandani tari adbhut, khamir na taru kalay...",
+      "guj": "ખાનદાની તારી અદ્‌ભુત, ખમીર ન તારું કળાય..."
+    },
+    {
+      "display": "Tari masti, tari dhiraj, tari priti, tari garaj...",
+      "guj": "તારી મસ્તી, તારી ધીરજ, તારી પ્રીતિ, તારી ગરજ..."
+    },
+    {
+      "display": "Tari karuna aparampar...",
+      "guj": "તારી કરુણા અપરંપાર..."
+    },
+    {
+      "display": "He atmiyasamrat, tu suhrudbhav sakshat",
+      "guj": "હે આત્મીયસમ્રાટ, તું સુહૃદભાવ સાક્ષાત્"
+    },
+    {
+      "display": "Tu am jivan adhar, taro mahima aparampar...",
+      "guj": "તું અમ જીવન આધાર, તારો મહિમા અપરંપાર..."
+    },
+    {
+      "display": "Swami, samaru aho dinrat...!",
+      "guj": "સ્વામિ, સમરું અહો દિનરાત...!"
+    },
+    {
+      "display": "Atmiya shwas chhe taro, atmiyata bhari vani...",
+      "guj": "આત્મીય શ્ર્વાસ છે તારો, આત્મીયતા ભરી વાણી..."
+    },
+    {
+      "display": "Atmiya shwas chhe taro, atmiyata bhari vani...",
+      "guj": "આત્મીય શ્ર્વાસ છે તારો, આત્મીયતા ભરી વાણી..."
+    },
+    {
+      "display": "Atmiya prandularo, tu murti atmiyata ni...",
+      "guj": "આત્મીય પ્રાણદુલારો, તું મૂર્તિ આત્મીયતાની..."
+    },
+    {
+      "display": "Atmiya prandularo, tu murti atmiyata ni...",
+      "guj": "આત્મીય પ્રાણદુલારો, તું મૂર્તિ આત્મીયતાની..."
+    },
+    {
+      "display": "Tara pagle pagle prasarti, saurabh to atmiyata ni...",
+      "guj": "તારા પગલે પગલે પ્રસરતી, સૌરભ તો આત્મીયતાની..."
+    },
+    {
+      "display": "Kalpanatit, taro bhido, tu atmiyaswarup sau no...",
+      "guj": "કલ્પનાતીત, તારો ભીડો, તું આત્મીયસ્વરૂપ સૌનો..."
+    },
+    {
+      "display": "Tu atmiyasindhu amap...",
+      "guj": "તું આત્મીયસિંધુ અમાપ..."
+    },
+    {
+      "display": "He atmiyasamrat, tu suhrudbhav sakshat",
+      "guj": "હે આત્મીયસમ્રાટ, તું સુહૃદભાવ સાક્ષાત્"
+    },
+    {
+      "display": "Tu am jivan adhar, taro mahima aparampar...",
+      "guj": "તું અમ જીવન આધાર, તારો મહિમા અપરંપાર..."
+    },
+    {
+      "display": "Swami, samaru aho dinrat...!",
+      "guj": "સ્વામિ, સમરું અહો દિનરાત...!"
+    },
+    {
+      "display": "Atmiya taru darshan, atmiyata tav jivan...",
+      "guj": "આત્મીય તારું દર્શન, આત્મીયતા તવ જીવન..."
+    },
+    {
+      "display": "Atmiya taru darshan, atmiyata tav jivan...",
+      "guj": "આત્મીય તારું દર્શન, આત્મીયતા તવ જીવન..."
+    },
+    {
+      "display": "Atmiyata ma Swami, te kidhu saghalu samarpan...",
+      "guj": "આત્મીયતામાં સ્વામી, તેં કીધું સઘળું સમર્પણ..."
+    },
+    {
+      "display": "Atmiyata ma Swami, te kidhu saghalu samarpan...",
+      "guj": "આત્મીયતામાં સ્વામી, તેં કીધું સઘળું સમર્પણ..."
+    },
+    {
+      "display": "Bhulka thaine rahie to, bani jay atmiya jivan...",
+      "guj": "ભૂલકાં થઈને રહીએ તો, બની જાય આત્મીય જીવન..."
+    },
+    {
+      "display": "Hash tari mali jae, he Swami, tu rizi jaye...",
+      "guj": "હાશ તારી મળી જાએ, હે સ્વામિ, તું રીઝી જાયે..."
+    },
+    {
+      "display": "Evi suruchi pragtav...",
+      "guj": "એવી સુરુચિ પ્રગટાવ..."
+    },
+    {
+      "display": "He atmiyasamrat, tu suhrudbhav sakshat",
+      "guj": "હે આત્મીયસમ્રાટ, તું સુહૃદભાવ સાક્ષાત્"
+    },
+    {
+      "display": "Tu am jivan adhar, taro mahima aparampar...",
+      "guj": "તું અમ જીવન આધાર, તારો મહિમા અપરંપાર..."
+    },
+    {
+      "display": "Swami, samaru aho dinrat...!",
       "guj": "સ્વામિ, સમરું અહો દિનરાત...!"
     }
   ]
