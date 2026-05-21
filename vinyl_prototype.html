@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhajan Live — Vinyl</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<style>
+/* ── Variables ── */
+:root {
+  --cream:        #f0ebe0;
+  --cream-2:      #e6e0d0;
+  --cream-3:      #ddd5c0;
+  --ink:          #1a1714;
+  --ink-mid:      #3a3530;
+  --ink-dim:      #8a8278;
+  --ink-faint:    rgba(26,23,20,0.08);
+  --accent:       #c4603a;
+  --accent-soft:  rgba(196,96,58,0.1);
+  --vinyl-dark:   #1c1a18;
+  --label-warm:   #d4c9b0;
+  --shadow-warm:  rgba(26,23,20,0.14);
+}
+
+/* ── Reset & base ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 100%; min-height: 100vh;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'EB Garamond', Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Grain overlay ── */
+body::before {
+  content: '';
+  position: fixed; inset: 0; z-index: 200;
+  pointer-events: none;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 300px;
+}
+
+/* ── Warm wash at bottom ── */
+body::after {
+  content: '';
+  position: fixed; bottom: 0; left: 0; right: 0;
+  height: 40vh; z-index: 0; pointer-events: none;
+  background: linear-gradient(to top,
+    rgba(196,96,58,0.055) 0%,
+    transparent 100%
+  );
+}
+
+/* ── Header ── */
+header {
+  position: relative; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 20px 40px;
+  border-bottom: 1px solid var(--ink-faint);
+}
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 14px; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--ink);
+}
+.logo em { font-style: normal; color: var(--accent); }
+.header-links {
+  display: flex; gap: 28px; list-style: none;
+}
+.header-links a {
+  font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--ink-dim); text-decoration: none; transition: color 0.15s;
+}
+.header-links a:hover, .header-links a.on { color: var(--ink); }
+.header-links a.on {
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 1px;
+}
+
+/* ── Main layout ── */
+main {
+  position: relative; z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  min-height: calc(100vh - 61px);
+}
+
+/* ═══════════════════════════════
+   LEFT — Turntable
+═══════════════════════════════ */
+.left {
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  padding: 52px 48px;
+  border-right: 1px solid var(--ink-faint);
+}
+
+/* ── Deck ── */
+.deck-wrap {
+  position: relative;
+  width: 340px; height: 340px;
+  flex-shrink: 0;
+}
+
+/* The physical platter surface */
+.deck-surface {
+  position: absolute;
+  inset: 18px;
+  border-radius: 14px;
+  background: linear-gradient(148deg, #e8e2d2 0%, #d8d0be 100%);
+  box-shadow:
+    0 16px 48px rgba(26,23,20,0.2),
+    0 4px 12px rgba(26,23,20,0.1),
+    inset 0 1px 0 rgba(255,255,255,0.55),
+    inset 0 -1px 0 rgba(0,0,0,0.07);
+}
+
+/* Subtle concentric ring on the deck */
+.deck-surface::before {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 280px; height: 280px;
+  border-radius: 50%;
+  border: 1px solid rgba(26,23,20,0.07);
+  box-shadow: 0 0 0 8px rgba(26,23,20,0.035);
+}
+
+/* ── Vinyl disc ── */
+.vinyl {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 262px; height: 262px;
+  border-radius: 50%;
+  background:
+    /* Spindle hole */
+    radial-gradient(circle, #0e0d0c 0 1.8%, transparent 1.9%),
+    /* Warm label */
+    radial-gradient(circle, var(--label-warm) 0 21%, #c8bda4 21% 22%, transparent 22.1%),
+    /* Label edge ring */
+    radial-gradient(circle, transparent 22%, #1c1a18 22.1% 23%, transparent 23.1%),
+    /* Grooves — alternating subtle dark bands */
+    repeating-radial-gradient(circle,
+      #1c1a18 0%,
+      #242220 0.55%,
+      #1c1a18 1.1%,
+      #201e1c 1.65%
+    );
+  box-shadow:
+    0 8px 32px rgba(26,23,20,0.45),
+    0 2px 8px rgba(26,23,20,0.25),
+    inset 0 0 0 1px rgba(255,255,255,0.03);
+  animation: spin 7s linear infinite;
+  will-change: transform;
+}
+
+/* Sheen on vinyl surface */
+.vinyl::after {
+  content: '';
+  position: absolute; inset: 0; border-radius: 50%;
+  background:
+    radial-gradient(ellipse at 32% 22%,
+      rgba(255,255,255,0.09) 0%,
+      transparent 52%
+    ),
+    radial-gradient(ellipse at 68% 78%,
+      rgba(255,255,255,0.03) 0%,
+      transparent 40%
+    );
+  pointer-events: none;
+}
+
+@keyframes spin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Vinyl swap animations */
+.vinyl.exit {
+  animation: vinylExit 0.52s cubic-bezier(0.55, 0, 1, 0.45) forwards;
+}
+.vinyl.enter {
+  animation: vinylEnter 0.52s cubic-bezier(0, 0.55, 0.45, 1) forwards;
+}
+
+@keyframes vinylExit {
+  0%   { transform: translate(-50%, -50%) rotate(0deg);           opacity: 1; }
+  100% { transform: translate(calc(-50% - 310px), -50%) rotate(-38deg); opacity: 0; }
+}
+@keyframes vinylEnter {
+  0%   { transform: translate(calc(-50% + 310px), -50%) rotate(38deg);  opacity: 0; }
+  100% { transform: translate(-50%, -50%) rotate(0deg);           opacity: 1; }
+}
+
+/* ── Tonearm ── */
+/* 
+  Arm pivot at deck top-right area.
+  Using an absolutely positioned SVG.
+  Pivot at (148, 18) within the SVG.
+  The SVG is positioned top-right of the deck-wrap.
+*/
+.arm-svg-wrap {
+  position: absolute;
+  top: 0; right: 0;
+  width: 200px; height: 220px;
+  pointer-events: none;
+  z-index: 20;
+}
+.arm-g {
+  transform-origin: 148px 22px; /* pivot */
+  transition: transform 0.75s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.arm-g.lifted {
+  transform: rotate(-22deg);
+}
+
+/* ── Now playing ── */
+.now-playing {
+  margin-top: 44px;
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+}
+.np-eyebrow {
+  font-size: 10px; letter-spacing: 0.32em; text-transform: uppercase;
+  color: var(--ink-dim); margin-bottom: 12px;
+}
+.np-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px; font-weight: 700;
+  line-height: 1.08; color: var(--ink);
+  letter-spacing: -0.015em;
+  transition: opacity 0.22s ease;
+}
+.np-title.dim { opacity: 0; }
+
+.np-meta {
+  margin-top: 9px;
+  font-size: 15px; font-style: italic;
+  color: var(--ink-dim); letter-spacing: 0.02em;
+}
+
+/* Progress */
+.progress-row {
+  margin-top: 22px;
+  display: flex; align-items: center; gap: 14px;
+}
+.prog-time {
+  font-size: 12px; color: var(--ink-dim);
+  letter-spacing: 0.05em; width: 34px;
+}
+.prog-track {
+  flex: 1; height: 1px; background: rgba(26,23,20,0.13);
+  position: relative;
+}
+.prog-fill {
+  position: absolute; top: 0; left: 0;
+  height: 100%; background: var(--ink);
+  width: 26%;
+  animation: prog 14s linear infinite;
+}
+.prog-fill::after {
+  content: '';
+  position: absolute; right: -3.5px; top: -3.5px;
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--ink);
+}
+@keyframes prog { from{width:0%} to{width:100%} }
+
+/* ═══════════════════════════════
+   RIGHT — Bhajan list
+═══════════════════════════════ */
+.right {
+  display: flex; flex-direction: column;
+  padding: 44px 36px;
+  background: var(--cream);
+  position: relative; z-index: 1;
+}
+
+.list-eyebrow {
+  font-size: 10px; letter-spacing: 0.32em; text-transform: uppercase;
+  color: var(--ink-dim); margin-bottom: 30px;
+}
+
+.b-list { display: flex; flex-direction: column; gap: 1px; }
+
+.b-item {
+  display: flex; align-items: center; gap: 16px;
+  padding: 14px 18px; border-radius: 9px;
+  cursor: pointer; border: none; background: transparent;
+  text-align: left; width: 100%;
+  transition: background 0.15s ease;
+  position: relative;
+}
+.b-item::after {
+  content: '';
+  position: absolute; bottom: 0; left: 18px; right: 18px;
+  height: 1px; background: var(--ink-faint);
+}
+.b-item:last-child::after { display: none; }
+.b-item:hover { background: rgba(26,23,20,0.03); }
+
+.b-item.active {
+  background: var(--ink);
+}
+.b-item.active::after { display: none; }
+
+.b-num {
+  font-family: 'EB Garamond', serif;
+  font-size: 12px; font-style: italic;
+  color: var(--ink-dim); width: 22px; flex-shrink: 0;
+}
+.b-item.active .b-num { color: rgba(240,235,224,0.35); }
+
+.b-info { flex: 1; }
+.b-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px; font-weight: 400;
+  color: var(--ink); line-height: 1.2;
+}
+.b-item.active .b-title { color: #f0ebe0; }
+.b-lines {
+  font-size: 12px; font-style: italic;
+  color: var(--ink-dim); margin-top: 1px;
+}
+.b-item.active .b-lines { color: rgba(240,235,224,0.38); }
+
+.b-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--accent); flex-shrink: 0;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.b-item.active .b-dot { opacity: 1; }
+
+/* Status card at bottom */
+.status-card {
+  margin-top: auto;
+  padding: 22px 0 0;
+  border-top: 1px solid var(--ink-faint);
+  display: flex; flex-direction: column; gap: 12px;
+}
+.s-row {
+  display: flex; align-items: baseline; justify-content: space-between;
+}
+.s-key {
+  font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--ink-dim);
+}
+.s-val {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px; color: var(--ink);
+}
+.s-val.hi { color: var(--accent); }
+.s-heard {
+  font-size: 13px; font-style: italic; color: var(--ink-dim);
+  line-height: 1.4; margin-top: 2px;
+  font-family: 'EB Garamond', serif;
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="logo">Bhajan <em>Live</em></div>
+  <ul class="header-links">
+    <a href="#" class="on">Admin</a>
+    <a href="#">Display →</a>
+  </ul>
+</header>
+
+<main>
+
+  <!-- LEFT: Turntable -->
+  <div class="left">
+    <div class="deck-wrap">
+      <div class="deck-surface"></div>
+
+      <!-- The spinning vinyl -->
+      <div class="vinyl" id="vinyl"></div>
+
+      <!-- Tonearm SVG -->
+      <div class="arm-svg-wrap">
+        <svg width="200" height="220" viewBox="0 0 200 220" overflow="visible">
+          <g class="arm-g" id="arm-g">
+            <!-- Arm rod: from pivot (148,22) toward vinyl groove -->
+            <line
+              x1="148" y1="22"
+              x2="52"  y2="170"
+              stroke="#9a9490" stroke-width="3.2" stroke-linecap="round"/>
+
+            <!-- Headshell angled at tip -->
+            <g transform="translate(52,170) rotate(-35)">
+              <rect x="-5" y="0" width="18" height="7" rx="2"
+                fill="#7a7470" stroke="#6a6460" stroke-width="0.5"/>
+              <!-- Stylus tip -->
+              <circle cx="4" cy="9" r="2.5" fill="#c4603a"/>
+            </g>
+
+            <!-- Anti-skate counterweight arm -->
+            <line
+              x1="148" y1="22"
+              x2="168" y2="10"
+              stroke="#aaa8a2" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="171" cy="8" r="5.5" fill="#bab8b2" stroke="#9a9890" stroke-width="1"/>
+
+            <!-- Pivot base -->
+            <circle cx="148" cy="22" r="12"
+              fill="url(#pivotGrad)" stroke="#b0ada8" stroke-width="1.2"/>
+            <circle cx="148" cy="22" r="4.5"
+              fill="#7a7874" stroke="#5a5855" stroke-width="1"/>
+          </g>
+
+          <defs>
+            <radialGradient id="pivotGrad" cx="40%" cy="35%">
+              <stop offset="0%"   stop-color="#d8d4cc"/>
+              <stop offset="100%" stop-color="#a8a49c"/>
+            </radialGradient>
+          </defs>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Info -->
+    <div class="now-playing">
+      <div class="np-eyebrow">Now Playing</div>
+      <div class="np-title" id="np-title">Dole Dole</div>
+      <div class="np-meta">Bhajan &nbsp;·&nbsp; Line <span id="line">3</span> of <span id="total">19</span></div>
+      <div class="progress-row">
+        <span class="prog-time">0:28</span>
+        <div class="prog-track"><div class="prog-fill" id="prog"></div></div>
+        <span class="prog-time" style="text-align:right">3:45</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: Bhajan list -->
+  <div class="right">
+    <div class="list-eyebrow">Select Bhajan</div>
+
+    <div class="b-list" id="b-list"></div>
+
+    <div class="status-card">
+      <div class="s-row">
+        <span class="s-key">Match</span>
+        <span class="s-val hi" id="s-match">78%</span>
+      </div>
+      <div class="s-row">
+        <span class="s-key">Line</span>
+        <span class="s-val" id="s-line">3 / 19</span>
+      </div>
+      <div class="s-row" style="flex-direction:column;gap:4px;align-items:flex-start">
+        <span class="s-key">Last Heard</span>
+        <span class="s-heard" id="s-heard">ડોલે ડોલે જ્યાં દશે...</span>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<script>
+const bhajans = [
+  { title: 'Dole Dole',         lines: 19 },
+  { title: 'Jay Sadguru',       lines: 24 },
+  { title: 'Hari Tari Leela',   lines: 16 },
+  { title: 'Om Namah Shivay',   lines: 22 },
+  { title: 'Swamini Vato',      lines: 18 },
+  { title: 'Akhand Anand Karo', lines: 20 },
+]
+
+const heardSamples = [
+  'ડોલે ડોલે જ્યાં દશે...',
+  'જય સદ્ગુરુ સ્વામી...',
+  'હરિ તારી લીલા...',
+  'ઓમ નમઃ શિવાય...',
+  'સ્વામીની વાતો...',
+  'અખંડ આનંદ કરો...',
+]
+
+let cur = 0
+let busy = false
+
+const vinyl   = document.getElementById('vinyl')
+const armG    = document.getElementById('arm-g')
+const npTitle = document.getElementById('np-title')
+const lineEl  = document.getElementById('line')
+const totalEl = document.getElementById('total')
+const sLine   = document.getElementById('s-line')
+const sHeard  = document.getElementById('s-heard')
+const bList   = document.getElementById('b-list')
+const prog    = document.getElementById('prog')
+
+function render() {
+  bList.innerHTML = ''
+  bhajans.forEach((b, i) => {
+    const btn = document.createElement('button')
+    btn.className = 'b-item' + (i === cur ? ' active' : '')
+    btn.innerHTML = `
+      <span class="b-num">${String(i + 1).padStart(2, '0')}</span>
+      <span class="b-info">
+        <div class="b-title">${b.title}</div>
+        <div class="b-lines">${b.lines} lines</div>
+      </span>
+      <span class="b-dot"></span>
+    `
+    if (i !== cur) {
+      btn.addEventListener('click', () => { if (!busy) load(i) })
+    }
+    bList.appendChild(btn)
+  })
+}
+
+function load(idx) {
+  busy = true
+
+  // Step 1 — arm lifts
+  armG.classList.add('lifted')
+
+  setTimeout(() => {
+    // Step 2 — vinyl exits left
+    vinyl.className = 'vinyl exit'
+    npTitle.classList.add('dim')
+
+    setTimeout(() => {
+      // Step 3 — vinyl enters right (new)
+      cur = idx
+      vinyl.className = 'vinyl enter'
+
+      // Update text
+      npTitle.textContent = bhajans[idx].title
+      lineEl.textContent  = '1'
+      totalEl.textContent = bhajans[idx].lines
+      sLine.textContent   = '1 / ' + bhajans[idx].lines
+      sHeard.textContent  = heardSamples[idx]
+      npTitle.classList.remove('dim')
+
+      // Restart progress bar
+      prog.style.animation = 'none'
+      void prog.offsetWidth
+      prog.style.animation = ''
+
+      render()
+
+      setTimeout(() => {
+        // Step 4 — settle to spinning
+        vinyl.className = 'vinyl'
+
+        // Step 5 — arm drops back after slight delay
+        setTimeout(() => {
+          armG.classList.remove('lifted')
+          busy = false
+        }, 250)
+      }, 540)
+
+    }, 500) // wait for exit
+
+  }, 480) // wait for arm lift
+}
+
+render()
+</script>
+</body>
+</html>
