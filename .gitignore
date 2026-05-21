@@ -1,20 +1,25 @@
-.env
-.env.*
-!.env.example
-venv/
+# Python
+__pycache__/
+*.pyc
+*.pyo
 .venv/
+env/
+
+# Model cache (2.4GB — never commit this)
+~/.cache/huggingface/
+
+# Secrets
+.env
+
+# Audio files (too large, private)
 audio/
 *.m4a
 *.mp3
 *.wav
-*.ogg
-output/
-logs/
-transcripts/
+
+# Logs
 log_*.txt
 transcript_*.txt
-__pycache__/
-*.pyc
+
+# OS
 .DS_Store
-.vscode/
-file_tree.txt
